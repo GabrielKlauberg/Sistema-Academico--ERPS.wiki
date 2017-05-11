@@ -1,41 +1,48 @@
 Welcome to the Sistema-Academico--ERPS wiki!
 
-# TITULO
+# Sistema Acadêmico
 
-### NOME
-{Nome}
+### Cadastro
 
-### DESCRIÇÃO
-{Descrição}
-
-### ATORES
-1. {Ator 1}
-2. {Ator 2}
-
-### PRÉ-CONDIÇÕES
-1. {Pré-Condição 1}
-
-### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### FLUXOS ALTERNATIVOS 
-** (A1) Fluxo Alternativo **
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+* [Cadastrar Aluno](cadastrarAluno)
+* [Cadastrar Enturmação](Cadastrar~Enturmacao)
+* [Cadastrar Disciplina](cadastrarDisciplica)
+* [Cadastrar Professor](cadastrarProfessor)
+* [Cadastrar Responsável](cadastrarResponsavel)
 
 
-### ESTRUTURAS DE DADOS
-**(Estrutura 1)**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+### Financeiro
+
+* Gerar Mensalidade
+* Requerer Mudança de Turma
+* Manter Ficha Financeira
+* Fazer Integração do Sistema com o Banco
+* Gerar Relatório
+* Fazer Consolidação Bancaria 
+* Cancelar Mensalidades
+* Receber Pagamento
+* Efetuar Baixa do Sistema
+* Imprimir Recibo do Pagamento
 
 
-### REGRAS DE NEGÓCIO
+### Acadêmico
 
-(RN1) (Regra de Negócio)
+* Requerer Mudança de Turma
+* Cancelar Enturmação
+* Manter Ficha Financeira
+*Fazer Integração do Sistema com o Banco
+* Efetuar Notas Online
+* Efetuar Trabalhos Online
+* Efetuar Avaliação Online
+* Consultar Notas
+* Acessar Agenda de Avaliação
+* Consultar Extrato de Mensalidade
+
+### Relatório 
+
+* Imprimir Relatório de Ficha Acadêmica
+* Imprimir Relatório de Ficha Financeira do Aluno
+* Imprimir Relatório de Alunos por Turma
+* Imprimir Relatório de Extrato de Mensalidade
 
 
