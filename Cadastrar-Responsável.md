@@ -1,4 +1,4 @@
-# Cadastrar Disciplína.
+# Cadastrar Responsável.
 
 ### DESCRIÇÃO
 
