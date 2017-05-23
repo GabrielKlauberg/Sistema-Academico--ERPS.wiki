@@ -7,7 +7,8 @@
 1.Funcionário da Secretária.
 
 ### PRÉ-CONDIÇÕES
-1. Ter uma pessoa responsável/confiável.
+1. Cadastro de Alunos.
+2. Cadastro de Disciplina.
 
 ### FLUXO PRINCIPAL
 
@@ -21,18 +22,22 @@
 
 ### FLUXOS ALTERNATIVOS
 
-O fluc
+## "Nome da turma duplicado "
+
+1. Sistema valida regra de negocio RN1.
+2. Sistema exibe mensagem "já existe turma com o mesmo nome".
 
 ### ESTRUTURAS DE DADOS
 
-Turma()
+Turma() 
+
 1. Nome
-2. Curso
-3. Disciplina
-4. Ano Letivo
+2. Ano Letivo
 
 ### REGRAS DE NEGÓCIO
 
-(R1) Validar o nome da aluno
+(R1) Validar o nome da turma
+O sistema não deve permitir o cadastro de turma com um nome já existente.
 
-O sistema deve permite que o cadastro de alunos com um nome já existente, se eles tiverem uma matrícula diferente.
+(R2) Validar a duplicidade de curso/ano/disciplina.
+O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
