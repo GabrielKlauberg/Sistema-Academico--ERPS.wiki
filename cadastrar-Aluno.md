@@ -1,5 +1,4 @@
-# NOME
-Cadastro de Aluno. 
+# Cadastro de Aluno. 
 
 ### DESCRIÇÃO
 Efetuar cadastro dos alunos.
