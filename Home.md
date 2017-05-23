@@ -4,11 +4,11 @@ Welcome to the Sistema-Academico--ERPS wiki!
 
 ### Cadastro
 
-* [Cadastrar Aluno](cadastrarAluno)
-* [Cadastrar Enturmação](Cadastrar~Enturmacao)
-* [Cadastrar Disciplina](cadastrarDisciplica)
-* [Cadastrar Professor](cadastrarProfessor)
-* [Cadastrar Responsável](cadastrarResponsavel)
+* [Cadastrar Aluno](cadastrar-Aluno)
+* [Cadastrar Enturmação](Cadastrar-Enturmacão)
+* [Cadastrar Disciplina](Cadastrar-Disciplíca)
+* [Cadastrar Professor](Cadastrar-Professor)
+* [Cadastrar Responsável](Cadastrar-Responsável)
 
 
 ### Financeiro
