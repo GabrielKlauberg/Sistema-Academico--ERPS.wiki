@@ -1,37 +1,41 @@
-NOME
+##NOME
+Cadastro de Aluno. 
 
-{Nome}
+##DESCRIÇÃO
+Efetuar cadastro dos alunos.
 
-DESCRIÇÃO
+##ATORES
+1.Funcionário.
 
-{Descrição}
+##PRÉ-CONDIÇÕES
+1. Ter uma pessoa responsável.
 
-ATORES
+##FLUXO PRINCIPAL
 
-{Ator 1}
-{Ator 2}
-PRÉ-CONDIÇÕES
+1. Usuário faz o cadastro dos alunos. 
+2. Usuário acessa o cadastro de alunos.
+3. Sistema exibe os alunos já cadastrados (exibir todos os campos do cadastro)
+4. Usuário seleciona a opção "INCLUIR"
+5. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA.
+6. O usuário preenche todos os campos e clica em "SALVAR"
+7. O sistema valida as informações de acordo com as regras: RN1, RN2
+8. Sistema exibe mensagem de sucesso "Aluno cadastrado com sucesso"
 
-{Pré-Condição 1}
-FLUXO PRINCIPAL
+##FLUXOS ALTERNATIVOS
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-FLUXOS ALTERNATIVOS
+O nome do aluno pode ser publicado.
+1. Sistema valida regra de negocio Rn1
 
-** (A1) Fluxo Alternativo **
+##ESTRUTURAS DE DADOS
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-ESTRUTURAS DE DADOS
+(ALUNO)
+1. Nome
+2. Curso
+3. Disciplina
+4. Ano Letivo
 
-(Estrutura 1)
+##REGRAS DE NEGÓCIO
 
-{Passo 1}
-{Passo 2}
-{Passo 3}
-REGRAS DE NEGÓCIO
+(R1) Validar o nome da aluno
 
-(RN1) (Regra de Negócio)
+O sistema deve permite que o cadastro de alunos com um nome já existente, se eles tiverem uma matrícula diferente.
