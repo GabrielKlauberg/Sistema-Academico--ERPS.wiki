@@ -22,8 +22,7 @@
 
 ### FLUXOS ALTERNATIVOS
 
-## "Nome da turma duplicado "
-
+"Nome da turma duplicado "
 1. Sistema valida regra de negocio RN1.
 2. Sistema exibe mensagem "já existe turma com o mesmo nome".
 
