@@ -1,16 +1,16 @@
-##NOME
+# NOME
 Cadastro de Aluno. 
 
-##DESCRIÇÃO
+### DESCRIÇÃO
 Efetuar cadastro dos alunos.
 
-##ATORES
+### ATORES
 1.Funcionário.
 
-##PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 1. Ter uma pessoa responsável.
 
-##FLUXO PRINCIPAL
+### FLUXO PRINCIPAL
 
 1. Usuário faz o cadastro dos alunos. 
 2. Usuário acessa o cadastro de alunos.
@@ -21,12 +21,12 @@ Efetuar cadastro dos alunos.
 7. O sistema valida as informações de acordo com as regras: RN1, RN2
 8. Sistema exibe mensagem de sucesso "Aluno cadastrado com sucesso"
 
-##FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 O nome do aluno pode ser publicado.
 1. Sistema valida regra de negocio Rn1
 
-##ESTRUTURAS DE DADOS
+### ESTRUTURAS DE DADOS
 
 (ALUNO)
 1. Nome
@@ -34,7 +34,7 @@ O nome do aluno pode ser publicado.
 3. Disciplina
 4. Ano Letivo
 
-##REGRAS DE NEGÓCIO
+### REGRAS DE NEGÓCIO
 
 (R1) Validar o nome da aluno
 
