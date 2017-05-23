@@ -4,7 +4,7 @@ Welcome to the Sistema-Academico--ERPS wiki!
 
 ### Cadastro
 
-* [Cadastrar Aluno](cadastrar-Aluno)
+* [Cadastrar Aluno](Cadastrar-Aluno)
 * [Cadastrar Enturmação](Cadastrar-Enturmacão)
 * [Cadastrar Disciplina](Cadastrar-Disciplíca)
 * [Cadastrar Professor](Cadastrar-Professor)
