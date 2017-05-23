@@ -28,7 +28,7 @@
 
 ### ESTRUTURAS DE DADOS
 
-Turma() 
+(TURMA)
 
 1. Nome
 2. Ano Letivo
