@@ -29,12 +29,21 @@
 
 ### ESTRUTURAS DE DADOS
 
-Aluno() 
+(Aluno)
 
 1. PROFESSOR RESPONSÁVEL
 2. NOME DISCIPLINA
 3. CARGA HORARIA.
 
 ### REGRAS DE NEGÓCIO
+
+(R1) Validar o nome do responsável
+
+* O sistema não deve permitir o cadastro de disciplinas com um nome já existente mesmo tendo responsáveis diferentes.
+
+(R2) Professores
+
+* Professores diferentes podem dar aula da mesma disciplina.
+
 
 
