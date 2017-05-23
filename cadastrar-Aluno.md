@@ -1,12 +1,15 @@
 # Cadastro de Aluno. 
 
 ### DESCRIÇÃO
-Efetuar cadastro dos alunos.
+
+1. Efetuar cadastro dos alunos.
 
 ### ATORES
+
 1.Funcionário.
 
 ### PRÉ-CONDIÇÕES
+
 1. Ter uma pessoa responsável.
 
 ### FLUXO PRINCIPAL
