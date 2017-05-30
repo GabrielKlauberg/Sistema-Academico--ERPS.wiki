@@ -1,16 +1,18 @@
-# titulo. 
+# Gerar Mensalidade. 
 
 ### DESCRIÇÃO
 
-1. 
+1. Gera a Mensalidade/Gera um boleto.
 
 ### ATORES
 
-1.
+1.Funcionário.
+2.Aluno.
 
 ### PRÉ-CONDIÇÕES
 
-1. 
+1. [Cadastrar Aluno](https://github.com/GabrielKlauberg/Sistema-Academico--ERPS/wiki/cadastrar-Aluno)
+2. 
 
 ### FLUXO PRINCIPAL
 
