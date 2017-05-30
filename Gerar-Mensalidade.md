@@ -7,23 +7,20 @@
 ### ATORES
 
 1.Funcionário.
+
 2.Aluno.
 
 ### PRÉ-CONDIÇÕES
 
 1. [Cadastrar Aluno](https://github.com/GabrielKlauberg/Sistema-Academico--ERPS/wiki/cadastrar-Aluno)
-2. 
 
 ### FLUXO PRINCIPAL
 
-1. Usuário faz o cadastro dos alunos. 
-2. Usuário acessa o cadastro de alunos.
-3. Sistema exibe os alunos já cadastrados (exibir todos os campos do cadastro)
-4. Usuário seleciona a opção "INCLUIR"
-5. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA.
-6. O usuário preenche todos os campos e clica em "SALVAR"
-7. O sistema valida as informações de acordo com as regras: RN1, RN2
-8. Sistema exibe mensagem de sucesso "Aluno cadastrado com sucesso"
+1. Usuário acessa o emissor do boleto. 
+2. Usuário exibe os boletos pendentes a serem gerados e também os que já foram pagos.
+3. Usuário seleciona "Gerar Boleto".
+4 O sistema exibe a tela o boleto exibido. 
+
 
 ### FLUXOS ALTERNATIVOS
 
