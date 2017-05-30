@@ -27,7 +27,7 @@ Welcome to the Sistema-Academico--ERPS wiki!
 
 ### Acadêmico
 
-* [Enturmar-Aluno](Enturmar Aluno)
+* [Enturmar Aluno](Enturmar-Aluno)
 * Requerer Mudança de Turma
 * Cancelar Enturmação
 * Manter Ficha Financeira
