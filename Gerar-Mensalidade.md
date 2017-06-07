@@ -19,24 +19,26 @@
 1. Usuário acessa o emissor do boleto. 
 2. Usuário exibe os boletos pendentes a serem gerados e também os que já foram pagos.
 3. Usuário seleciona "Gerar Boleto".
-4 O sistema exibe a tela o boleto exibido. 
+4. Sistema exibe a tela o boleto emitido, com os seguintes campos: Nome, Turno, Valor, Curso, Juros e Condições de Taxas(caso o vencimento do boleto).
+5. O usuário preenche todos os campos e clica em "Emitir".
+6. Sistema exibe mensagem de sucesso "Mensalidade gerada com sucesso".
 
 
 ### FLUXOS ALTERNATIVOS
-
-O nome do aluno pode ser publicado.
-1. Sistema valida regra de negocio Rn1
+  
 
 ### ESTRUTURAS DE DADOS
 
-(ALUNO)
-1. 
-2. 
-3.
-4. 
+(Gerar Boleto)
+1. Nome do Pagador.
+2. Valor a pagar.
+3. Método de pagamento. 
 
 ### REGRAS DE NEGÓCIO
 
-(R1) 
+(R1) Gerar Segunda.
 
-O sistema deve permite que o cadastro de alunos com um nome já existente, se eles tiverem uma matrícula diferente.
+* Gera a segunda via de boleto.
+(R2) Boleto Vencido.
+
+* Gera um novo boleto com os juros adicionados ao valor total do mês.
