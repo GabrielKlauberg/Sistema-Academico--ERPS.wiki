@@ -31,7 +31,7 @@
 
 ### ESTRUTURAS DE DADOS
 
-()
+(Fazer Integração: Sistema / Banco)
 
 1. Data
 2. Histórico
@@ -43,3 +43,15 @@
 
 
 ### REGRAS DE NEGÓCIO
+
+(RN1) Verificação de lançamentos no sistema duplicados.
+
+* Sistema deve comparar e verificar se o mesmo lançamento foi feito duas vezes.
+
+(RN2) Verificar Transferências feitas acima do saldo permitido
+
+* Sistema não deve permitir transferências superiores ao saldo.
+
+(RN3) Verificar Depósitos feitas acima do saldo permitido
+
+* Sistema não deve permitir depósitos superiores ao saldo.
