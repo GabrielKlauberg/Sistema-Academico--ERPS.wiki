@@ -16,11 +16,11 @@
 
 ### FLUXO PRINCIPAL
 
-1.Usuário acessa a tela de gerenciamento de mensalidades dos alunos.
-2. O sistema mostra todas as mensalidades em aberto do mês e aquelas que estejam vencidas (apenas do ano letivo atual).
-3. Usuário seleciona uma mensalidade de um aluno desejado.
-4. O sistema mostra todo o histórico de pagamentos do aluno.
-5. O sistema mostra ao usuário a situação da mensalidade do aluno em relação as regras de negócio R1, R2 e R3.
+1. Usuário acessa a tela de gerenciamento de mensalidades dos alunos.
+2.  O sistema mostra todas as mensalidades em aberto do mês e aquelas que estejam vencidas (apenas do ano letivo atual).
+3.  Usuário seleciona uma mensalidade de um aluno desejado.
+4.  O sistema mostra todo o histórico de pagamentos do aluno.
+5.  O sistema mostra ao usuário a situação da mensalidade do aluno em relação as regras de negócio R1, R2 e R3.
 
 ### ESTRUTURAS DE DADOS
 
