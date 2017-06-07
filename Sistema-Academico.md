@@ -16,7 +16,7 @@ Welcome to the Sistema-Academico--ERPS wiki!
 * [Gerar Mensalidade](Gerar-Mensalidade)
 * [Manter Ficha Financeira](Manter-Ficha-Financeira)
 * [Fazer Integração do Sistema com o Banco](Fazer-Integração-do-Sistema-com-o-Banco)
-* [Gerar Relatório](Gerar-Relatório)
+* [Gerar Relatório Financeiro](Gerar-Relatório-Financeiro)
 * Fazer Consolidação Bancaria 
 * Cancelar Mensalidades
 * Receber Pagamento
