@@ -22,26 +22,17 @@
 4.  O sistema mostra todo o histórico de pagamentos do aluno.
 5.  O sistema mostra ao usuário a situação da mensalidade do aluno em relação as regras de negócio R1, R2 e R3.
 
+### FLUXOS ALTERNATIVOS
+
+
 ### ESTRUTURAS DE DADOS
 
-(Manter a Mensalidade)
+(Manter a FIXA financeira)
+
 1. Aluno
 2. Mensalidade (em relação ao mês).
 3. Situação da Mensalidade (pago ou em atraso).
 
-### FLUXOS ALTERNATIVOS
-
-
-
-
-
-### ESTRUTURAS DE DADOS
-
-(Alteração na Enturmação)
-1. Turma
-2. Aluno
-3. Boleto
-4. Funcionário 
 
 ### REGRAS DE NEGÓCIO
 
