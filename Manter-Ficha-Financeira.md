@@ -28,7 +28,7 @@
 
 ### ESTRUTURAS DE DADOS
 
-(Manter a FIXA financeira)
+(Manter a ficha financeira)
 
 1. Aluno
 2. Mensalidade (em relação ao mês).
