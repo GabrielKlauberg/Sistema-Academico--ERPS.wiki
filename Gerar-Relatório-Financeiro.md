@@ -42,6 +42,6 @@
 ### REGRAS DE NEGÓCIO
 
 (RN1) Sistema sem histórico de registros.
-* Se o sistema ainda não possuir histórico de registros deverá aparecer no relatório a seguinte mensagem "SISTEMA SEM HISTÓRICO DE REGISTROS FINANCEIROS É NECESSÁRIO QUE FAÇA A INTEGRAÇÃO DO SISTEMA COM O BANCO."
+* Se o sistema ainda não possuir histórico de registros deverá aparecer no relatório a seguinte mensagem "O sistema não possui histórico de registros, será necessário a integração do sistema com o banco. ".
 
 
