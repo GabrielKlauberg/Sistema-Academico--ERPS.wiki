@@ -39,6 +39,7 @@
 (R1) Gerar Segunda.
 
 * Gera a segunda via de boleto.
+
 (R2) Boleto Vencido.
 
 * Gera um novo boleto com os juros adicionados ao valor total do mês.
