@@ -1,0 +1,45 @@
+# Fazer Integração do Sistema com o Banco
+
+### DESCRIÇÃO
+
+1. Fazer com que os funcionários do departamento financeiro façam a interação entre o sistema com o extrato disponibilizado pelo banco.
+
+### ATORES
+
+1.Funcionário do Departamento Financeiro.
+
+### PRÉ-CONDIÇÕES
+
+1. Ter uma conta bancária.
+2. Estar com o extrato em mãos.
+
+### FLUXO PRINCIPAL
+
+1. Usuário acessa a tela do relacionado ao financeiro do sistema.
+2. Sistema mostra todo o histórico e os saldos disponíveis no sistema (que já foram conciliados).
+3. Usuário com acesso ao extrato financeiro faz as alterações no sistema necessárias para fazer com que o histórico no sistema fique igual ao do extrato no banco verificando se o caixa está fechando.
+4. Sistema vai exibir o saldo atual e mostrar-rá possíveis erros de conciliação em relação ao saldo no sistema(se houver).
+5. O sistema salva os dados inseridos do extrato.
+
+### FLUXOS ALTERNATIVOS
+
+"Possíveis fluxos"
+
+1. Saldo diferente do extrato.
+2. Possíveis erros de saldo.
+3. Erros de permissão, visualização ou permissões de acesso e edição.
+
+### ESTRUTURAS DE DADOS
+
+()
+
+1. Data
+2. Histórico
+3. Débito
+4. Crédito
+5. Saldo
+6. Transferência
+7. Depósito
+
+
+### REGRAS DE NEGÓCIO
