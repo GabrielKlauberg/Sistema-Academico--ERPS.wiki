@@ -17,11 +17,11 @@ Welcome to the Sistema-Academico--ERPS wiki!
 * [Manter Ficha Financeira](Manter-Ficha-Financeira)
 * [Fazer Integração do Sistema com o Banco](Fazer-Integração-do-Sistema-com-o-Banco)
 * [Gerar Relatório Financeiro](Gerar-Relatório-Financeiro)
-* Fazer Consolidação Bancaria 
-* Cancelar Mensalidades
-* Receber Pagamento
-* Efetuar Baixa do Sistema
-* Imprimir Recibo do Pagamento
+* [Fazer Consolidação Bancaria](Fazer-Consolidação-Bancaria)
+* [Cancelar Mensalidades](Cancelar-Mensalidades)
+* [Receber Pagamento](Receber-Pagamento)
+* [Efetuar Baixa do Sistema](Efetuar-Baixa-do-Sistema)
+* [Imprimir Recibo do Pagamento](Imprimir-Recibo-do-Pagamento)
 
 
 ### Acadêmico
