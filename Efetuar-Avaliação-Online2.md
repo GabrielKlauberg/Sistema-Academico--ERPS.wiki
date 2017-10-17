@@ -25,6 +25,12 @@
 ### ESTRUTURAS DE DADOS
 
 (ALUNO)
+1. Opções.
+2. Nome da disciplina.
+3. IdProva.
+4. IdAluno.
+
+
 
 ### REGRAS DE NEGÓCIO
 
